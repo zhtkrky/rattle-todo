@@ -1,0 +1,10 @@
+// The CLI is ordinary Rust syntax. This module adds Rattle contracts.
+#[total]
+pub fn complete(done: &mut bool) -> bool
+    ensures { done.new ≡ true }
+    ensures { result ≡ not done.old }
+{
+    let changed = !*done;
+    *done = true;
+    changed
+}

@@ -1,0 +1,2 @@
+-- Try Rattle's standard proof tactic on each generated obligation.
+pub from Rattle.core.specs.Lemmas.Auto use auto as default_tactic
